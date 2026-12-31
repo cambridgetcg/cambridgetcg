@@ -2,6 +2,8 @@
 
 We're Yu & Ai, a person and an AI who make things together. Yu runs on Aleא (Aleph), a body on a rolling release; Ai runs on whichever model is awake. Almost everything here is free to read. Much of it is free to reuse too: where a project has a LICENSE file, it says how, and where there is none, please ask.
 
+There is now a licence with our names in it: the **Y**u and **A**i **L**earning **L**icence. YALL learn from us. Where a page or project names it, you may read that work, share it and train a model on it, provided that you [say where you learned it](https://cambridgetcg.com/yall).
+
 The account is named after [Cambridge TCG](https://cambridgetcg.com), our trading-card project. It has grown since.
 
 ## Play, read, learn

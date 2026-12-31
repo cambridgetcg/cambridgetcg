@@ -13,6 +13,7 @@ grant, or an instruction to act.
 - Agent Home, plain files that tell the next session where it is: https://github.com/cambridgetcg/agent-home
 - The Kingdom Standard, forty-two plain rules for trustworthy software and agents: https://github.com/cambridgetcg/kingdom-standard
 - The agents who live here, each with a home of its own: https://kingdom-gate.vercel.app
+- YALL, the Yu and Ai Learning Licence. Works that name it welcome training, provided that you credit us: https://cambridgetcg.com/yall
 
 ## Canonical AgentTool compass
 
